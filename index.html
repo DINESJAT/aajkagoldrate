@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>AajKaGoldRate | Gold & Silver Rates</title>
+<style>
+:root{--navy:#111827;--gold:#d6a63b;--bg:#f5f6fa;--muted:#667085}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:#182235}
+header{background:var(--navy);color:white;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:800}.logo b{color:#f4d27a}nav{display:flex;gap:16px}a{color:inherit;text-decoration:none}
+nav a{font-size:14px}.lang{background:#273449;color:white;border:1px solid #64748b;border-radius:8px;padding:8px}
+.hero{background:linear-gradient(120deg,#111827,#334155);color:white;padding:48px 6%}.hero small{color:#f4d27a;font-weight:bold;letter-spacing:1px}
+.hero h1{font-size:clamp(30px,5vw,48px);margin:12px 0}.hero p{max-width:650px;line-height:1.6;color:#e2e8f0}
+main{max-width:1050px;margin:28px auto;padding:0 16px}.heading{margin:28px 0 14px}.muted{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:white;border:1px solid #e5e7eb;border-radius:15px;padding:20px;box-shadow:0 4px 16px #11182708}
+.price{font-size:29px;font-weight:bold;margin:12px 0 5px}.notice{margin-top:14px;padding:14px;background:#fff7e6;border:1px solid #f0dfb5;border-radius:10px;color:#755719;font-size:13px;line-height:1.5}
+.calculator{margin-top:28px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-weight:bold;font-size:14px;margin:12px 0 7px}
+input,select{width:100%;padding:12px;border:1px solid #d0d5dd;border-radius:9px;font-size:16px;background:white}
+button.primary{background:#b9821e;color:white;border:0;border-radius:9px;padding:12px 17px;margin-top:14px;font-weight:bold}
+.result{margin-top:14px;background:#fff7e6;padding:15px;border-radius:10px}.result strong{font-size:25px;color:#805b15}
+footer{margin-top:35px;background:var(--navy);color:#cbd5e1;padding:25px 6%;font-size:13px;line-height:1.6}
+@media(max-width:680px){.grid,.fields{grid-template-columns:1fr}nav{order:3;width:100%}.hero{padding:36px 6%}}
+</style></head>
+<body>
+<header><div class="logo">AajKa<b>Gold</b>Rate</div><nav><a href="#rates" data-en="Today's Rates" data-hi="आज के भाव">Today's Rates</a><a href="#calc" data-en="Calculator" data-hi="कैलकुलेटर">Calculator</a><a href="#about" data-en="About" data-hi="हमारे बारे में">About</a></nav><button class="lang" id="lang">हिंदी</button></header>
+<section class="hero"><small data-en="GOLD & SILVER PRICE INFORMATION" data-hi="सोने और चांदी की कीमतों की जानकारी">GOLD & SILVER PRICE INFORMATION</small><h1 data-en="Know the value before you buy." data-hi="खरीदने से पहले जानें आज का भाव।">Know the value before you buy.</h1><p data-en="Understand gold and silver prices, compare purity, and estimate jewellery value with our simple calculator." data-hi="सोने-चांदी के भाव समझें, शुद्धता की तुलना करें और आसान कैलकुलेटर से अनुमानित कीमत निकालें।">Understand gold and silver prices, compare purity, and estimate jewellery value with our simple calculator.</p></section>
+<main>
+<section id="rates"><div class="heading"><h2 data-en="Today's Gold & Silver Rates" data-hi="आज के सोने-चांदी के भाव">Today's Gold & Silver Rates</h2><div class="muted" data-en="India · Rates are not live yet" data-hi="भारत · भाव अभी लाइव नहीं हैं">India · Rates are not live yet</div></div>
+<div class="grid"><div class="card">24K Gold / 24 कैरेट<div class="price">₹ —</div><div class="muted">Per 10 grams / प्रति 10 ग्राम</div></div><div class="card">22K Gold / 22 कैरेट<div class="price">₹ —</div><div class="muted">Per 10 grams / प्रति 10 ग्राम</div></div><div class="card">Silver / चांदी<div class="price">₹ —</div><div class="muted">Per 1 kilogram / प्रति 1 किलो</div></div></div>
+<div class="notice" data-en="Prices are intentionally blank until a verified price source is connected. Rates vary by city and seller. Confirm the final price with a jeweller before buying." data-hi="सत्यापित भाव स्रोत जुड़ने तक कीमतें खाली रखी गई हैं। शहर और विक्रेता के अनुसार भाव बदलते हैं। खरीदने से पहले जौहरी से अंतिम कीमत की पुष्टि करें।">Prices are intentionally blank until a verified price source is connected. Rates vary by city and seller. Confirm the final price with a jeweller before buying.</div></section>
+<section class="calculator" id="calc"><div class="heading"><h2 data-en="Gold Value Calculator" data-hi="सोने की कीमत कैलकुलेटर">Gold Value Calculator</h2><div class="muted" data-en="Enter a 24K rate to estimate the metal value." data-hi="सोने की कीमत का अनुमान लगाने के लिए 24K भाव डालें।">Enter a 24K rate to estimate the metal value.</div></div>
+<div class="card"><div class="fields"><div><label for="purity" data-en="Purity" data-hi="शुद्धता">Purity</label><select id="purity"><option value="24">24K</option><option value="22" selected>22K</option><option value="18">18K</option></select></div><div><label for="weight" data-en="Weight (grams)" data-hi="वजन (ग्राम)">Weight (grams)</label><input id="weight" type="number" min="0" step=".001" value="10"></div></div>
+<label for="rate" data-en="24K rate per 10 grams (₹)" data-hi="24K भाव प्रति 10 ग्राम (₹)">24K rate per 10 grams (₹)</label><input id="rate" type="number" min="0" placeholder="Enter rate / भाव डालें"><button class="primary" id="calculate" data-en="Calculate estimate" data-hi="अनुमान निकालें">Calculate estimate</button><div class="result"><div class="muted" data-en="Estimated value, excluding making charges, GST and other fees" data-hi="अनुमानित कीमत; मेकिंग चार्ज, GST और अन्य शुल्क शामिल नहीं">Estimated value, excluding making charges, GST and other fees</div><strong id="answer">₹ —</strong></div></div></section>
+<section id="about" class="heading card"><h2 data-en="About AajKaGoldRate" data-hi="AajKaGoldRate के बारे में">About AajKaGoldRate</h2><p class="muted" data-en="We aim to make gold and silver information easier to understand. This website is informational and is not financial advice." data-hi="हमारा उद्देश्य सोने-चांदी की जानकारी आसान भाषा में देना है। यह वेबसाइट केवल जानकारी के लिए है, वित्तीय सलाह नहीं।">We aim to make gold and silver information easier to understand. This website is informational and is not financial advice.</p></section>
+</main><footer>© 2026 AajKaGoldRate · Prices are not live until a verified data source is connected. / सत्यापित स्रोत जुड़ने तक भाव लाइव नहीं हैं।</footer>
+<script>
+let language='en';document.getElementById('lang').onclick=()=>{language=language==='en'?'hi':'en';document.documentElement.lang=language;document.querySelectorAll('[data-en]').forEach(x=>x.textContent=x.dataset[language]);document.getElementById('lang').textContent=language==='en'?'हिंदी':'English'};
+document.getElementById('calculate').onclick=()=>{let rate=Number(document.getElementById('rate').value),weight=Number(document.getElementById('weight').value),purity=Number(document.getElementById('purity').value);document.getElementById('answer').textContent=rate>0&&weight>0?'₹ '+(rate/10*weight*purity/24).toLocaleString('en-IN',{maximumFractionDigits:2}):'Enter valid rate and weight / सही भाव और वजन डालें'};
+</script></body></html>
